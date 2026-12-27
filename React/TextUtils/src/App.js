@@ -4,7 +4,7 @@ import Navbar from "./Components/Navbar";
 import TextForm from "./Components/TextForm";
 import Alerts from "./Components/Alerts";
 import About from "./Components/About";
-import { BrowserRouter as Router, Routes, Route} from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route} from "react-router";
 
 function App() {
   const [alert, setAlert] = useState(null);
